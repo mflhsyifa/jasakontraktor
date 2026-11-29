@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -14,52 +13,71 @@
 <body>
 
 
-<!-- Topbar -->
-<div class="container py-2">
-    <div class="d-flex align-items-center justify-content-between flex-wrap">
-        <img src="img/Logo.png" alt="Logo" class="logo-nav">
-        <button class="btn btn-primary d-lg-none ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#infoKontak">
-            <i class="bi bi-chevron-down"></i>
-        </button>
-        <div class="collapse d-lg-flex w-100" id="infoKontak">
-            <div class="d-flex align-items-center gap-3 p-3"><i class="bi bi-phone text-primary fs-1"></i><div>0812-8260-2586<br><small class="text-secondary">Customer Service 24 Jam</small></div></div>
-            <div class="d-flex align-items-center gap-3 p-3"><i class="bi bi-envelope text-primary fs-1"></i><div>fumidapool@gmail.com<br><small class="text-secondary">Hubungi Kami Via Email</small></div></div>
-            <div class="d-flex align-items-center gap-3 p-3"><i class="bi bi-geo-alt text-primary fs-1"></i><div>Jl. Kebagusan Raya No.69<br><small class="text-secondary">Jakarta Selatan</small></div></div>
-        </div>
-    </div>
-</div>
+<!-- Header: logo + info kontak (baris atas), menu (baris bawah) -->
+<header class="site-header">
+    <div class="container">
+        <div class="d-flex flex-wrap align-items-center">
 
-<!-- Navbar -->
-<nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top">
-    <div class="container-fluid">
-        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarleft" aria-controls="navbarleft">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="offcanvas offcanvas-start" tabindex="-1" id="navbarleft" aria-labelledby="navbarleftLabel">
-            <div class="offcanvas-header">
-                <h5 class="offcanvas-title" id="navbarleftLabel">Menu</h5>
-                <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            <!-- Hamburger (mobile) + Logo -->
+            <div class="d-flex align-items-center gap-2 order-1 py-2">
+                <button class="btn btn-outline-secondary d-lg-none" type="button"
+                        data-bs-toggle="offcanvas" data-bs-target="#navbarleft"
+                        aria-controls="navbarleft" aria-label="Buka menu">
+                    <i class="bi bi-list fs-4"></i>
+                </button>
+                <img src="img/Logo.png" alt="Logo" class="logo-nav">
             </div>
-            <div class="offcanvas-body">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link active" href="#hero">Beranda</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">Tentang Kami</a></li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Layanan Kami</a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#layanan">Pembuatan Kolam Renang</a></li>
-                            <li><a class="dropdown-item" href="#layanan">Renovasi Kolam Renang</a></li>
-                            <li><a class="dropdown-item" href="#layanan">Perawatan Kolam Renang</a></li>
+
+            <!-- Tombol info kontak (mobile) -->
+            <button class="btn btn-primary d-lg-none ms-auto order-2" type="button" data-bs-toggle="collapse" data-bs-target="#infoKontak" aria-label="Info kontak">
+                <i class="bi bi-chevron-down"></i>
+            </button>
+
+            <!-- Menu: di desktop tampil di baris bawah logo, di mobile jadi offcanvas -->
+            <nav class="navbar navbar-expand-lg p-0 order-3 nav-row">
+                <div class="offcanvas offcanvas-start" tabindex="-1" id="navbarleft" aria-labelledby="navbarleftLabel">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title" id="navbarleftLabel">Menu</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body flex-lg-grow-1">
+                        <ul class="navbar-nav">
+                            <li class="nav-item"><a class="nav-link" href="#hero">Beranda</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#about">Tentang Kami</a></li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Layanan Kami</a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#layanan">Pembuatan Kolam Renang</a></li>
+                                    <li><a class="dropdown-item" href="#layanan">Renovasi Kolam Renang</a></li>
+                                    <li><a class="dropdown-item" href="#layanan">Perawatan Kolam Renang</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item"><a class="nav-link" href="#">Artikel dan Blog</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#kontak">Kontak Kami</a></li>
                         </ul>
-                    </li>
-                    <li class="nav-item"><a class="nav-link" href="#">Artikel dan Blog</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#galeri">Galeri</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak Kami</a></li>
-                </ul>
+
+                        <!-- Ikon sosial media -->
+                        <div class="nav-social d-flex align-items-center gap-3 ms-lg-auto mt-4 mt-lg-0 fs-4">
+                            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                            <a href="#" aria-label="Google"><i class="bi bi-google"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Info kontak: mobile di bawah (collapse), desktop di sebelah kanan logo -->
+            <div class="collapse d-lg-flex w-100 order-4 order-lg-2" id="infoKontak">
+                <div class="d-flex align-items-center gap-3 p-3"><i class="bi bi-phone text-primary fs-1"></i><div>0812-8260-2586<br><small class="text-secondary">Customer Service 24 Jam</small></div></div>
+                <div class="d-flex align-items-center gap-3 p-3"><i class="bi bi-envelope text-primary fs-1"></i><div>fumidapool@gmail.com<br><small class="text-secondary">Hubungi Kami Via Email</small></div></div>
+                <div class="d-flex align-items-center gap-3 p-3"><i class="bi bi-geo-alt text-primary fs-1"></i><div>Jl. Kebagusan Raya No.69<br><small class="text-secondary">Jakarta Selatan</small></div></div>
             </div>
+
         </div>
     </div>
-</nav>
+</header>
 
    <!--HERO-->
 <section id="hero" class="position-relative">
@@ -190,7 +208,7 @@
 
       <div class="col" data-aos="zoom-in" data-aos-delay="100">
         <div class="card h-100 text-center">
-          <img src="img/over.png" class="card-img-top" height="220">
+          <img src="img/over.png" class="card-img-top" height="220" alt="Kolam renang overflow">
           <div class="card-body">
             <small>Kontraktor Kolam Renang</small>
             <hr class="border-primary border-2 opacity-100 w-25 mx-auto">
@@ -205,7 +223,7 @@
 
       <div class="col" data-aos="zoom-in" data-aos-delay="200">
         <div class="card h-100 text-center">
-          <img src="img/water.png" class="card-img-top" height="220">
+          <img src="img/water.png" class="card-img-top" height="220" alt="Water park">
           <div class="card-body">
             <small>Kontraktor Kolam Renang</small>
             <hr class="border-primary border-2 opacity-100 w-25 mx-auto">
@@ -220,7 +238,7 @@
 
       <div class="col" data-aos="zoom-in" data-aos-delay="300">
         <div class="card h-100 text-center">
-          <img src="img/skimer.png" class="card-img-top" height="220">
+          <img src="img/skimer.png" class="card-img-top" height="220" alt="Kolam renang skimmer">
           <div class="card-body">
             <small>Kontraktor Kolam Renang</small>
             <hr class="border-primary border-2 opacity-100 w-25 mx-auto">
@@ -235,7 +253,7 @@
 
       <div class="col" data-aos="zoom-in" data-aos-delay="400">
         <div class="card h-100 text-center">
-          <img src="img/renov.png" class="card-img-top" height="220">
+          <img src="img/renov.png" class="card-img-top" height="220" alt="Renovasi kolam renang">
           <div class="card-body">
             <small>Kontraktor Kolam Renang</small>
             <hr class="border-primary border-2 opacity-100 w-25 mx-auto">
@@ -281,7 +299,7 @@
         <!-- Nama Founder -->
         <div class="text-end mt-4 mb-4">
           <strong class="text-primary small">Abdul Rahman</strong>
-          <p class="small mb-0">Founder & CEO</p>
+          <p class="small mb-0">Founder &amp; CEO</p>
         </div>
 
         <hr>
@@ -507,9 +525,10 @@
 
 
 <section id="maps" class="position-relative">
-    <iframe src="https://maps.google.com/maps?q=-6.3061615,106.8279664&z=17&output=embed" width="100%" height="750" style="border:0;"></iframe>
+    <iframe src="https://maps.google.com/maps?q=-6.3061615,106.8279664&z=17&output=embed" width="100%" height="750" style="border:0;" title="Lokasi Fumida Pool"></iframe>
 
-   <div class="maps-box bg-dark text-white p-4">
+    <!-- Kotak hitam: di desktop menimpa peta, di mobile turun ke bawah peta -->
+    <div class="maps-box bg-dark text-white p-4">
         <h3 class="fw-bold text-primary mb-4">FUMIDA POOL</h3>
 
         <!-- Jam Operasional -->
@@ -615,10 +634,10 @@
         <p class="small mb-0">Copyright © Fumida Pool 2022. All rights reserved.</p>
     </div>
 
-    <!-- WHATSAPP -->
-    <a href="https://wa.me/6281282602586" class="btn btn-light rounded-pill position-fixed bottom-0 start-0 m-3 wa-pulse">
-      <i class="bi bi-whatsapp text-success fs-5"></i>
-      <span class="d-none d-sm-inline">Whatsapp Kami Sekarang</span>
+    <!-- WHATSAPP (di mobile hanya ikon) -->
+    <a href="https://wa.me/6281282602586" class="btn btn-light rounded-pill position-fixed bottom-0 start-0 m-3 wa-pulse" aria-label="WhatsApp">
+        <i class="bi bi-whatsapp text-success fs-5"></i>
+        <span class="d-none d-sm-inline">Whatsapp Kami Sekarang</span>
     </a>
 
 </footer>

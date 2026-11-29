@@ -3,12 +3,37 @@
   width: auto;
 }
 
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,.08);
+}
+
+/* Desktop: baris 1 = logo (kiri) + info kontak (kanan), baris 2 = menu.
+   Seluruh header menempel di atas saat scroll. */
 @media (min-width: 992px) {
-    #infoKontak {
-        width: auto !important;
-        flex: 1;
-        justify-content: end;
-    }
+  #infoKontak {
+    width: auto !important;
+    flex: 1;
+    justify-content: flex-end;
+  }
+  .site-header .nav-row {
+    width: 100%;
+    border-top: 1px solid rgba(0,0,0,.08);
+    padding: 0 !important;
+  }
+
+  /* Header: ukuran sedang */
+  .site-header .logo-nav { height: 40px; }
+  .site-header .py-2 { padding-top: .35rem !important; padding-bottom: .35rem !important; }
+  #infoKontak { font-size: .875rem; line-height: 1.25; }
+  #infoKontak > div { padding: .35rem .9rem !important; gap: .6rem !important; }
+  #infoKontak .fs-1 { font-size: 1.5rem !important; }
+  .site-header .nav-link { padding: .55rem 1rem; font-size: .95rem; }
+  .nav-social { font-size: 1.25rem !important; }
 }
 .hero-img {
   height: 80vh;
@@ -47,7 +72,8 @@
 
 html { scroll-behavior: smooth; }
 section { scroll-margin-top: 70px; }
-body { overflow-x: hidden; }
+@media (min-width: 992px) { section { scroll-margin-top: 120px; } }
+html, body { overflow-x: clip; max-width: 100%; } /* clip (bukan hidden) supaya sticky tetap jalan */
 
 /* Gelombang air di dasar hero */
 .hero-waves {
@@ -62,7 +88,7 @@ body { overflow-x: hidden; }
 @keyframes move3 { 0% { transform: translate(-90px, 0); } 100% { transform: translate(85px, 0); } }
 
 /* Navbar */
-.navbar { box-shadow: 0 2px 10px rgba(0,0,0,.08); }
+.site-header .navbar { box-shadow: none; }
 .navbar-nav .nav-link { position: relative; }
 .navbar-nav .nav-link::after {
   content: ""; position: absolute; left: .5rem; right: .5rem; bottom: 2px;
@@ -71,6 +97,10 @@ body { overflow-x: hidden; }
 }
 .navbar-nav .nav-link:hover::after,
 .navbar-nav .nav-link.active::after { transform: scaleX(1); }
+
+/* Ikon sosial media di navbar */
+.nav-social a { color: var(--bs-primary); display: inline-block; transition: transform .3s, color .3s; }
+.nav-social a:hover { transform: translateY(-3px) scale(1.15); color: var(--bs-primary-text-emphasis, #052c65); }
 
 /* Kartu layanan */
 #layanan .card { overflow: hidden; transition: transform .3s, box-shadow .3s; }
@@ -119,6 +149,10 @@ body { overflow-x: hidden; }
 .gallery-item:hover .gallery-overlay { opacity: 1; }
 
 
+/* Dropdown "Pilih Jenis Kolam" tidak boleh tertutup ikon section di bawahnya
+   (elemen AOS memakai transform sehingga membuat lapisan sendiri) */
+#welcome { position: relative; z-index: 5; }
+
 /* ==========================================================
    RESPONSIVE / MOBILE
    ========================================================== */
@@ -144,7 +178,13 @@ body { overflow-x: hidden; }
     margin-left: 0;
   }
 
-  /* Keunggulan: */
+  /* Header mobile: lengket di atas; kalau info kontak dibuka tetap bisa di-scroll */
+  .site-header {
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+
+  /* Keunggulan: hilangkan garis vertikal saat kolom bertumpuk */
   #keunggulan .col {
     border: 0 !important;
     margin-bottom: 2rem;
@@ -172,6 +212,7 @@ body { overflow-x: hidden; }
   /* Parallax CTA */
   .cta-parallax { padding: 60px 0; }
   .cta-parallax h2 { font-size: 1.4rem; }
+  /* iOS Safari tidak mendukung position: fixed dengan baik */
   .cta-parallax > img { position: absolute; }
 
   /* Galeri */
@@ -184,6 +225,8 @@ body { overflow-x: hidden; }
   footer .col-md-4 h2 { font-size: 1.5rem; }
   footer .col-md-3.fw-bold,
   footer .col-md-9 { text-align: center; }
+
+  /* Tombol WA & to-top lebih kecil */
   .wa-pulse { padding: .5rem .7rem; }
   #toTop { width: 42px; height: 42px; padding: 0; }
 }
