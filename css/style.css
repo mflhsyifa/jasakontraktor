@@ -18,7 +18,7 @@
 
 .batas { 
     height: 50px;
-    Width: 100%;
+    width: 100%;
 }
 
 #maps iframe {
@@ -118,3 +118,72 @@ body { overflow-x: hidden; }
 }
 .gallery-item:hover .gallery-overlay { opacity: 1; }
 
+
+/* ==========================================================
+   RESPONSIVE / MOBILE
+   ========================================================== */
+
+/* ===== Maps: desktop ===== */
+.maps-box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 366px;
+  height: 720px;
+  margin-left: 15%;
+}
+
+/* ===== Tablet & mobile (< 992px) ===== */
+@media (max-width: 991.98px) {
+  /* Maps: peta di atas, kotak hitam di bawah */
+  #maps iframe { height: 350px; }
+  #maps .maps-box {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+  }
+
+  /* Keunggulan: */
+  #keunggulan .col {
+    border: 0 !important;
+    margin-bottom: 2rem;
+  }
+
+  /* Footer */
+  footer .container.bg-white { margin-top: -40px !important; }
+  footer .container.bg-white .row > div { text-align: center; }
+  footer .logo-nav { margin: 0 auto; display: block; }
+}
+
+/* ===== Mobile (< 576px) ===== */
+@media (max-width: 575.98px) {
+  /* Hero */
+  .hero-img { height: 70vh; min-height: 380px; }
+  #hero h1 { font-size: 2rem; }
+  #hero .lead { font-size: 1rem; }
+  #hero .btn {
+    display: block;
+    width: 80%;
+    margin: .4rem auto;
+  }
+  .hero-waves { height: 40px; }
+
+  /* Parallax CTA */
+  .cta-parallax { padding: 60px 0; }
+  .cta-parallax h2 { font-size: 1.4rem; }
+  .cta-parallax > img { position: absolute; }
+
+  /* Galeri */
+  .gallery-item img { height: 200px; }
+
+  /* Topbar kontak */
+  #infoKontak .fs-1 { font-size: 1.8rem !important; }
+
+  /* Footer */
+  footer .col-md-4 h2 { font-size: 1.5rem; }
+  footer .col-md-3.fw-bold,
+  footer .col-md-9 { text-align: center; }
+  .wa-pulse { padding: .5rem .7rem; }
+  #toTop { width: 42px; height: 42px; padding: 0; }
+}
