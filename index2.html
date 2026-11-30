@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YAN-QIE JAYA POOL - Kontraktor Kolam Renang</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <!-- Header: logo + info kontak (baris atas), menu (baris bawah) -->
+    <header class="site-header">
+        <div class="container">
+            <div class="d-flex flex-wrap align-items-center">
+
+                <!-- Hamburger (mobile) + Logo -->
+                <div class="d-flex align-items-center gap-2 order-1 py-2">
+                    <button class="btn btn-outline-secondary d-lg-none" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#navbarleft" aria-controls="navbarleft" aria-label="Buka menu">
+                        <i class="bi bi-list fs-4"></i>
+                    </button>
+                    <img src="img/logoyq.png" alt="Logo YAN-QIE JAYA POOL" class="logo-nav">
+                </div>
+
+                <!-- Tombol info kontak (mobile) -->
+                <button class="btn btn-primary d-lg-none ms-auto order-2" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#infoKontak" aria-label="Info kontak">
+                    <i class="bi bi-chevron-down"></i>
+                </button>
+                <hr>
+                <!-- Menu: di desktop tampil di baris bawah logo, di mobile jadi offcanvas -->
+                <nav class="navbar navbar-expand-lg p-0 order-3 nav-row">
+                    <div class="offcanvas offcanvas-start" tabindex="-1" id="navbarleft"
+                        aria-labelledby="navbarleftLabel">
+                        <div class="offcanvas-header">
+                            <h5 class="offcanvas-title" id="navbarleftLabel">Menu</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body flex-lg-grow-1">
+                            <ul class="navbar-nav" style="">
+                                <li class="nav-item"><a class="nav-link" href="#hero">Beranda &nbsp;</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#about">Tentang Kami &nbsp;</a></li>
+                                <li class="nav-item dropdown">
+                                    <a class="nav-link dropdown-toggle" href="#" role="button"
+                                        data-bs-toggle="dropdown">Layanan Kami &nbsp;</a>
+                                    <ul class="dropdown-menu">
+                                        <li><a class="dropdown-item" href="#layanan">Pembuatan Kolam Renang</a></li>
+                                        <li><a class="dropdown-item" href="#layanan">Renovasi Kolam Renang</a></li>
+                                        <li><a class="dropdown-item" href="#layanan">Perawatan Kolam Renang</a></li>
+                                        <li><a class="dropdown-item" href="#layanan">Jacuzzi &amp; Water Feature</a>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <li class="nav-item"><a class="nav-link" href="#galeri">Galeri &nbsp;</a></li>
+                                <li class="nav-item"><a class="nav-link" href="#kontak">Kontak Kami &nbsp;</a></li>
+                            </ul>
+
+                            <!-- Ikon sosial media -->
+                            <!-- <div class="nav-social d-flex align-items-center gap-3 ms-lg-auto mt-4 mt-lg-0 fs-4">
+                                <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                                <a href="#" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                                <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                                <a href="#" aria-label="Google"><i class="bi bi-google"></i></a>
+                            </div> -->
+                        </div>
+                    </div>
+                </nav>
+
+                <!-- Info kontak: mobile di bawah (collapse), desktop di sebelah kanan logo -->
+                <div class="collapse d-lg-flex w-100 order-4 order-lg-2" id="infoKontak">
+                    <div class="d-flex align-items-center gap-3 p-3"><i class="bi bi-phone text-primary fs-1"></i>
+                        <div>0815-1428-9312<br><small class="text-secondary">Customer Service 24 Jam</small></div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 p-3"><i class="bi bi-envelope text-primary fs-1"></i>
+                        <div>yanqiejayapool@gmail.com<br><small class="text-secondary">Hubungi Kami Via Email</small>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 p-3"><i class="bi bi-geo-alt text-primary fs-1"></i>
+                        <div>Jl. Damai, Cipete Utara<br><small class="text-secondary">Kebayoran Baru, Jakarta
+                                Selatan</small></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!--HERO-->
+    <section id="hero" class="position-relative">
+        <div id="heroSlider" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+            <img src="img/hero1.png" class="d-block w-100 hero-img" alt="Kolam renang YAN-QIE JAYA POOL">
+        </div>
+
+        <!-- Lapisan gelap supaya tulisan terbaca -->
+        <div class="position-absolute top-0 bottom-0 start-0 end-0 bg-dark bg-opacity-50"></div>
+
+        <!-- Tulisan dan tombol -->
+        <div
+            class="position-absolute top-0 bottom-0 start-0 end-0 d-flex flex-column justify-content-center align-items-center text-center text-white px-3">
+            <p class="text-uppercase mb-2">Swimming Pool Specialist</p>
+            <h1 class="display-4 mb-3">
+                <span class="fw-bold text-primary">Pilihan Tepat</span><br>
+                <span class="fw-light">Kontraktor Kolam Renang</span>
+            </h1>
+            <p class="lead mb-4">Jasa Konstruksi, Renovasi, &amp; Perawatan Kolam Renang Pribadi, Komersial, Jacuzzi
+                &amp; Water Feature</p>
+            <div>
+                <a href="https://wa.me/6281514289312" class="btn btn-lg btn-primary mt-5 mt-md-3">HUBUNGI SEKARANG</a>
+                <a href="#kontak" class="btn btn-lg btn-dark mt-3">KONTAK KAMI</a>
+            </div>
+        </div>
+
+        <!-- Gelombang air bergerak -->
+        <svg class="hero-waves" viewBox="0 24 150 28" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+                <path id="wave-path" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z">
+                </path>
+            </defs>
+            <g class="wave1">
+                <use href="#wave-path" x="50" y="3"></use>
+            </g>
+            <g class="wave2">
+                <use href="#wave-path" x="50" y="0"></use>
+            </g>
+            <g class="wave3">
+                <use href="#wave-path" x="50" y="9"></use>
+            </g>
+        </svg>
+
+    </section>
+
+    <section id="welcome" class="py-5">
+        <div class="container">
+            <div class="row g-4 g-lg-5 align-items-start">
+
+                <div class="col-lg-8" data-aos="fade-up">
+                    <p class="mb-2">Selamat Datang di YAN-QIE JAYA POOL</p>
+                    <hr class="border-primary border-2 opacity-100 mt-0 mb-4 hr-pendek">
+
+                    <h2 class="display-6 fw-light">
+                        Jasa Pembuatan Kolam Renang<br>
+                        <strong class="fw-bold text-primary">Kokoh, Modern, dan Terpercaya</strong>
+                    </h2>
+
+                    <p class="fs-6 text-secondary mt-4">
+                        Berdiri sejak tahun 2020, <strong>YAN-QIE JAYA POOL</strong> (yan-qiejayapool.com) adalah
+                        penyedia jasa spesialis konstruksi, renovasi, dan perawatan kolam renang yang berdedikasi
+                        menghadirkan kualitas bangunan kokoh dengan estetika modern.
+                        Kami melayani pembuatan kolam renang pribadi, kolam renang komersial (hotel, vila, waterpark),
+                        hingga fasilitas pendukung seperti jacuzzi dan water feature dengan perhitungan teknis yang
+                        matang agar bebas kebocoran dan tahan lama.
+                    </p>
+                </div>
+
+                <!-- card -->
+                <div class="card col-lg-4 shadow-sm rounded-4 border-0" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-body">
+                        <p class="small mb-2">Wujudkan Kolam Impian Anda</p>
+                        <hr class="border-primary border-2 opacity-100 mt-0 mb-4 hr-pendek">
+                        <h3 class="fw-bold text-primary">Konsultasikan Pada Ahlinya</h3>
+                        <p class="small text-secondary my-4">
+                            Konsultasikan seluruh keinginan Anda dalam pembuatan kolam renang pribadi, komersial, maupun
+                            jacuzzi agar terencana dengan baik.
+                        </p>
+                        <div class="dropdown">
+                            <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Pilih Jenis Kolam
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#kontak">Kolam Renang Pribadi</a></li>
+                                <li><a class="dropdown-item" href="#kontak">Kolam Komersial (Hotel / Vila /
+                                        Waterpark)</a></li>
+                                <li><a class="dropdown-item" href="#kontak">Jacuzzi &amp; Water Feature</a></li>
+                                <li><a class="dropdown-item" href="#kontak">Kolam Renang Custom</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="keunggulan" class="py-5">
+        <div class="container-fluid">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+                <div class="col text-center border-end px-4" data-aos="fade-up" data-aos-delay="100">
+                    <i class="bi bi-person-badge display-1 text-primary"></i>
+                    <h2 class="fs-3 mt-4">Tim Profesional</h2>
+                    <hr class="border-primary border-2 opacity-100 w-25 mx-auto">
+                    <p class="fs-6">Seluruh tim konstruksi YAN-QIE JAYA POOL merupakan tenaga ahli berpengalaman sejak
+                        2020 di bidang kolam renang.</p>
+                </div>
+                <div class="col text-center border-end px-4" data-aos="fade-up" data-aos-delay="200">
+                    <i class="bi bi-boxes display-1 text-primary"></i>
+                    <h2 class="fs-3 mt-4">Material Terbaik</h2>
+                    <hr class="border-primary border-2 opacity-100 w-25 mx-auto">
+                    <p class="fs-6">Seluruh material yang kami gunakan berstandar tinggi demi menjamin struktur bangunan
+                        kokoh dan estetika modern.</p>
+                </div>
+                <div class="col text-center border-end px-4" data-aos="fade-up" data-aos-delay="300">
+                    <i class="bi bi-map display-1 text-primary"></i>
+                    <h2 class="fs-3 mt-4">Free Survey Lokasi</h2>
+                    <hr class="border-primary border-2 opacity-100 w-25 mx-auto">
+                    <p class="fs-6">Kami memberikan layanan gratis survey ke lokasi Anda untuk memastikan perencanaan
+                        desain dan struktur kolam secara maksimal.</p>
+                </div>
+                <div class="col text-center px-4" data-aos="fade-up" data-aos-delay="400">
+                    <i class="bi bi-shield-plus display-1 text-primary"></i>
+                    <h2 class="fs-3 mt-4">Garansi Konstruksi</h2>
+                    <hr class="border-primary border-2 opacity-100 w-25 mx-auto">
+                    <p class="fs-6">Kami memberikan garansi kebocoran struktur dan instalasi pada setiap pengerjaan demi
+                        keamanan dan kepuasan Anda.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <svg class="d-block w-100 bg-white" height="90" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="#8ee0f2" fill-opacity="0.4"
+            d="M0,40 C240,90 480,0 720,40 C960,80 1200,10 1440,45 L1440,90 L0,90 Z" />
+        <path fill="#8ee0f2" fill-opacity="0.7"
+            d="M0,55 C240,20 480,85 720,55 C960,25 1200,80 1440,55 L1440,90 L0,90 Z" />
+        <path fill="#8ee0f2" d="M0,70 C240,50 480,90 720,70 C960,50 1200,85 1440,70 L1440,90 L0,90 Z" />
+    </svg>
+
+
+    <section id="layanan" class="py-5" style="background-color: #8ee0f2;">
+        <h2 class="text-center mb-5">Layanan YAN-QIE JAYA POOL</h2>
+        <div class="container">
+
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4">
+
+                <div class="col" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card h-100 text-center">
+                        <img src="img/over.png" class="card-img-top" height="220"
+                            alt="Kolam renang pribadi dan overflow">
+                        <div class="card-body">
+                            <small>Kontraktor Kolam Renang</small>
+                            <hr class="border-primary border-2 opacity-100 w-25 mx-auto">
+                            <h5 class="card-title mt-2">Pembuatan Kolam Renang Pribadi</h5>
+                            <p class="card-text">Konstruksi kolam renang hunian sistem overflow maupun skimmer dengan
+                                desain fungsional yang selaras dengan arsitektur rumah Anda.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="https://wa.me/6281514289312" class="btn btn-secondary">Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card h-100 text-center">
+                        <img src="img/water.png" class="card-img-top" height="220"
+                            alt="Kolam renang komersial hotel vila waterpark">
+                        <div class="card-body">
+                            <small>Kontraktor Kolam Renang</small>
+                            <hr class="border-primary border-2 opacity-100 w-25 mx-auto">
+                            <h5 class="card-title mt-2">Kolam Komersial &amp; Waterpark</h5>
+                            <p class="card-text">Pembangunan kolam skala komersial untuk hotel, vila, resor, hingga
+                                waterpark dengan standar keamanan dan sirkulasi optimal.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="https://wa.me/6281514289312" class="btn btn-secondary">Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="card h-100 text-center">
+                        <img src="img/skimer.png" class="card-img-top" height="220" alt="Jacuzzi dan water feature">
+                        <div class="card-body">
+                            <small>Fasilitas Pendukung</small>
+                            <hr class="border-primary border-2 opacity-100 w-25 mx-auto">
+                            <h5 class="card-title mt-2">Jacuzzi &amp; Water Feature</h5>
+                            <p class="card-text">Pembuatan fasilitas relaksasi air hangat jacuzzi, air terjun dinding,
+                                dan elemen water feature modern untuk mempercantik area kolam.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="https://wa.me/6281514289312" class="btn btn-secondary">Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="card h-100 text-center">
+                        <img src="img/renov.png" class="card-img-top" height="220"
+                            alt="Renovasi dan perawatan kolam renang">
+                        <div class="card-body">
+                            <small>Kontraktor Kolam Renang</small>
+                            <hr class="border-primary border-2 opacity-100 w-25 mx-auto">
+                            <h5 class="card-title mt-2">Renovasi &amp; Perawatan Kolam</h5>
+                            <p class="card-text">Layanan perbaikan kebocoran, pembaruan keramik/mozaik, sistem pemipaan,
+                                serta perawatan rutin kualitas air kolam renang.</p>
+                        </div>
+                        <div class="card-footer bg-white border-0">
+                            <a href="https://wa.me/6281514289312" class="btn btn-secondary">Selengkapnya</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- Gambar -->
+                <div class="col-lg-4 mb-4 mb-lg-0" data-aos="fade-up">
+                    <img src="img/hero.png" class="img-fluid rounded-4 shadow" alt="YAN-QIE JAYA POOL">
+                    <div class="row mt-4">
+
+                        <div class="col-md-12 d-flex align-items-center gap-3 mb-3">
+                            <div class="border border-2 border-dark rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 90px; height: 90px; flex-shrink: 0;">
+                                <i class="bi bi-person-gear fs-1"></i>
+                            </div>
+
+                            <div>
+                                <h6 class="fw-bold">TIM PROFESIONAL</h6>
+                                <p class="small mb-0">
+                                    Ditangani langsung oleh tim arsitek, teknisi sipil, dan spesialis MEP yang
+                                    berpengalaman dalam konstruksi kolam renang.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="col-md-12 d-flex align-items-center gap-3 mb-3">
+                            <div class="border border-2 border-dark rounded-circle d-flex align-items-center justify-content-center"
+                                style="width: 90px; height: 90px; flex-shrink: 0;">
+                                <i class="bi bi-water fs-1"></i>
+                            </div>
+
+                            <div>
+                                <h6 class="fw-bold">TEKNOLOGI FILTER CANGGIH</h6>
+                                <p class="small mb-0">
+                                    Menggunakan sistem filtrasi dan sirkulasi air modern agar air kolam tetap jernih,
+                                    higienis, dan mudah dirawat.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Tentang, Visi & Misi -->
+                <div class="col-lg-8" data-aos="fade-up" data-aos-delay="150">
+
+                    <p class="small mb-2">TENTANG YAN-QIE JAYA POOL</p>
+                    <hr class="border-primary border-2 opacity-100 mt-0 mb-3 hr-pendek">
+
+                    <h2 class="h3 fw-light">
+                        <strong class="text-primary fw-bold">Spesialis Konstruksi, Renovasi</strong><br>
+                        &amp; Perawatan Kolam Renang Sejak 2020
+                    </h2>
+
+                    <p class="text-secondary mt-3">
+                        YAN-QIE JAYA POOL adalah penyedia jasa spesialis konstruksi, renovasi, dan perawatan kolam
+                        renang yang berdiri sejak tahun 2020. Didukung struktur tim teknis dan lapangan yang solid, kami
+                        berdedikasi menghadirkan kualitas bangunan yang kokoh dengan estetika modern untuk kebutuhan
+                        kolam pribadi, komersial (hotel, vila, waterpark), hingga fasilitas jacuzzi dan water feature.
+                    </p>
+                    <hr>
+                    <!-- Visi & Misi -->
+                    <div class="row g-3 mt-1 mb-3">
+                        <div class="col-md-12">
+                            <div class="p-0 bg-light rounded-3 h-100">
+                                <h6 class="fw-bold text-primary mb-2">VISI</h6>
+                                <p class="small text-secondary mb-0">
+                                    Menjadi kontraktor kolam renang terpercaya yang mengutamakan kualitas konstruksi,
+                                    keamanan, dan kepuasan pelanggan di seluruh Indonesia.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="col-md-12">
+                            <div class="p-0 bg-light rounded-3 h-100">
+                                <h6 class="fw-bold text-primary mb-2">MISI KAMI</h6>
+                                <ul class="small text-secondary ps-3 mb-0">
+                                    <li class="mb-1">Menghadirkan desain kolam renang yang fungsional, aman, dan selaras
+                                        dengan arsitektur bangunan klien.</li>
+                                    <li class="mb-1">Menerapkan standar konstruksi kokoh dengan material berkualitas
+                                        tinggi serta pengerjaan tepat waktu.</li>
+                                    <li>Memberikan layanan konsultasi, renovasi, dan perawatan purna jual yang responsif
+                                        dan bergaransi.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="cta-parallax">
+        <img src="img/hero.png" alt="">
+        <div class="container text-center" data-aos="zoom-in">
+            <h2 class="h2 fw-bold">
+                YAN-QIE JAYA POOL : Kontraktor Kolam Renang Terpercaya
+            </h2>
+            <hr class="border-white border-2 opacity-100 mt-3 mb-4 hr-pendek mx-auto">
+            <p class="mb-4">
+                Melayani Jasa Konstruksi, Renovasi, dan Perawatan Kolam Renang di Seluruh Indonesia
+                | Hubungi : 0815-1428-9312 (Call/WhatsApp)
+                | Kualitas Kokoh, Estetika Modern, dan Bergaransi.
+            </p>
+            <a href="https://wa.me/6281514289312" class="btn btn-outline-light btn-lg px-5">HUBUNGI SEKARANG</a>
+        </div>
+    </section>
+
+    <section id="procces" class="py-5">
+        <div class="container">
+
+            <!-- Judul -->
+            <div class="text-center mb-4">
+                <p class="mb-2">Proses Kerja Sama YAN-QIE JAYA POOL</p>
+                <hr class="border-black border-2 opacity-100 mt-0 mb-4 hr-pendek mx-auto">
+
+                <h2 class="h2 fw-light">
+                    Tahapan Pembuatan<br>
+                    <strong class="fw-bold text-primary">Kolam Renang</strong>
+                </h2>
+
+                <p>Berikut ini adalah proses kerja sama dalam pembuatan kolam renang bersama YAN-QIE JAYA POOL</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Penjelasan -->
+                <div class="col-md-6" data-aos="fade-up">
+                    <h5>Konstruksi Kolam Renang Pribadi &amp; Komersial</h5>
+
+                    <p class="text-secondary mt-3">
+                        Kolam renang modern tidak hanya menjadi sarana olahraga dan relaksasi keluarga,
+                        tetapi juga elemen estetika utama yang meningkatkan nilai properti hunian, hotel, maupun vila.
+                    </p>
+
+                    <p>
+                        YAN-QIE JAYA POOL merancang setiap proyek dengan memperhatikan keselarasan desain arsitektur,
+                        keamanan pengguna, serta efisiensi operasional jangka panjang.
+                    </p>
+
+                    <p>
+                        Faktor krusial seperti struktur beton kedap air, jalur pemipaan, sistem sirkulasi filtrasi,
+                        dan instalasi kelistrikan dikerjakan secara presisi untuk mencegah kebocoran dan meminimalkan
+                        biaya perawatan di masa mendatang.
+                    </p>
+                </div>
+
+                <!-- Accordion Proses -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="accordion accordion-flush" id="prosesKolam">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#survey">
+                                    1. Survey Lokasi
+                                </button>
+                            </h2>
+                            <div id="survey" class="accordion-collapse collapse" data-bs-parent="#prosesKolam">
+                                <div class="accordion-body">
+                                    Survey adalah langkah awal yang sangat penting dalam pembuatan kolam renang
+                                    untuk mengetahui kondisi lahan dan medan yang akan dibangun.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#konsultasi">
+                                    2. Konsultasi dan Gambar Arsitek
+                                </button>
+                            </h2>
+                            <div id="konsultasi" class="accordion-collapse collapse" data-bs-parent="#prosesKolam">
+                                <div class="accordion-body">
+                                    Tahap kedua setelah data lapangan didapat adalah perancangan desain kolam renang
+                                    agar fungsional, aman, dan selaras dengan arsitektur bangunan klien.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#rab">
+                                    3. Rancangan Anggaran Biaya (RAB)
+                                </button>
+                            </h2>
+                            <div id="rab" class="accordion-collapse collapse" data-bs-parent="#prosesKolam">
+                                <div class="accordion-body">
+                                    Setelah desain gambar disetujui, kami menyusun RAB secara transparan dan detail
+                                    mencakup spesifikasi material, peralatan sirkulasi, serta biaya pengerjaan.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#kontrak">
+                                    4. Surat Kontrak Kerja
+                                </button>
+                            </h2>
+                            <div id="kontrak" class="accordion-collapse collapse" data-bs-parent="#prosesKolam">
+                                <div class="accordion-body">
+                                    Jika RAB telah disetujui, tahap berikutnya adalah penandatanganan surat kontrak
+                                    kerja
+                                    yang memuat jadwal pelaksanaan, hak, kewajiban, serta ketentuan garansi konstruksi.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section id="galeri" class="py-5">
+        <div class="container text-center mb-5" data-aos="fade-up">
+            <p class="mb-2">Hasil Pekerjaan Kami</p>
+            <hr class="border-black border-2 opacity-100 mt-0 mb-4 hr-pendek mx-auto">
+            <h2 class="h2 fw-light">Galeri <strong class="fw-bold text-primary">YAN-QIE JAYA POOL</strong></h2>
+        </div>
+
+        <div class="container-fluid px-0" data-aos="fade-up" data-aos-delay="100">
+            <div class="row g-0">
+                <div class="col-lg-4 col-md-6">
+                    <a href="img/over.png" class="glightbox gallery-item d-block" data-gallery="galeri">
+                        <img src="img/over.png" alt="Kolam renang pribadi">
+                        <span class="gallery-overlay"><i class="bi bi-zoom-in"></i></span>
+                    </a>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <a href="img/water.png" class="glightbox gallery-item d-block" data-gallery="galeri">
+                        <img src="img/water.png" alt="Kolam komersial dan waterpark">
+                        <span class="gallery-overlay"><i class="bi bi-zoom-in"></i></span>
+                    </a>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <a href="img/skimer.png" class="glightbox gallery-item d-block" data-gallery="galeri">
+                        <img src="img/skimer.png" alt="Jacuzzi dan water feature">
+                        <span class="gallery-overlay"><i class="bi bi-zoom-in"></i></span>
+                    </a>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <a href="img/renov.png" class="glightbox gallery-item d-block" data-gallery="galeri">
+                        <img src="img/renov.png" alt="Renovasi kolam renang">
+                        <span class="gallery-overlay"><i class="bi bi-zoom-in"></i></span>
+                    </a>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <a href="img/hero1.png" class="glightbox gallery-item d-block" data-gallery="galeri">
+                        <img src="img/hero1.png" alt="Kolam renang modern">
+                        <span class="gallery-overlay"><i class="bi bi-zoom-in"></i></span>
+                    </a>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <a href="img/hero.png" class="glightbox gallery-item d-block" data-gallery="galeri">
+                        <img src="img/hero.png" alt="Konstruksi kolam renang">
+                        <span class="gallery-overlay"><i class="bi bi-zoom-in"></i></span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="maps" class="position-relative">
+        <iframe
+            src="https://maps.google.com/maps?q=Jalan+Damai,+Cipete+Utara,+Kebayoran+Baru,+Jakarta+Selatan&z=16&output=embed"
+            width="100%" height="750" style="border:0;" title="Lokasi Kantor Pusat YAN-QIE JAYA POOL"></iframe>
+
+        <!-- Kotak hitam: di desktop menimpa peta, di mobile turun ke bawah peta -->
+        <div class="maps-box bg-dark text-white p-4">
+            <h3 class="fw-bold text-primary mb-4">YAN-QIE JAYA POOL</h3>
+
+            <!-- Jam Operasional -->
+            <div class="small">
+                <div class="d-flex justify-content-between border-bottom py-2"><b>SENIN - JUMAT</b><span>8AM –
+                        9PM</span></div>
+                <div class="d-flex justify-content-between border-bottom py-2"><b>SABTU</b><span>8AM – 8PM</span></div>
+                <div class="d-flex justify-content-between border-bottom py-2"><b>MINGGU</b><span>8AM – 5PM</span></div>
+                <div class="d-flex justify-content-between py-2"><b>Libur Nasional</b><span>Tutup</span></div>
+            </div>
+
+            <hr class="my-3">
+
+            <!-- Hubungi Kami -->
+            <div class="d-flex gap-3 mb-3">
+                <i class="bi bi-phone fs-2 text-primary"></i>
+                <div>
+                    <h6 class="fw-bold mb-1">HUBUNGI KAMI</h6>
+                    <p class="small mb-0">0815-1428-9312<br>yanqiejayapool@gmail.com</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <!-- Kantor Pusat -->
+            <div class="d-flex gap-3 mb-3">
+                <i class="bi bi-building fs-2 text-primary"></i>
+                <div>
+                    <h6 class="fw-bold mb-1">KANTOR PUSAT</h6>
+                    <p class="small mb-0">Jl. Damai, Cipete Utara,<br>Kebayoran Baru, Jakarta Selatan</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <!-- Kantor Cabang -->
+            <div class="d-flex gap-3">
+                <i class="bi bi-geo-alt fs-2 text-primary"></i>
+                <div>
+                    <h6 class="fw-bold mb-1">KANTOR CABANG</h6>
+                    <p class="small mb-0">Jl. H. Muhtadi, Pengarasan,<br>Bantarkawung, Brebes</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="text-white pb-3" style="background-color: #0378a6;">
+
+        <!-- HEADER PUTIH -->
+        <div class="container bg-white text-dark position-relative shadow-sm" style="margin-top:-75px; z-index:3;">
+            <div class="row align-items-center">
+                <div class="col-md-3 bg-light p-4">
+                    <img src="img/logoyq.png" alt="Logo YAN-QIE JAYA POOL" class="logo-nav">
+                </div>
+                <div class="col-md-9 p-4 text-center text-lg-end">
+                    <h4 class="mb-0">YAN-QIE JAYA POOL</h4>
+                    <h4 class="fw-bold text-primary">SWIMMING POOL SPECIALIST</h4>
+                </div>
+                <!-- <div class="col-md-3 text-center fs-4">
+                    <i class="bi bi-facebook text-primary me-2"></i>
+                    <i class="bi bi-twitter text-primary me-2"></i>
+                    <i class="bi bi-instagram text-primary me-2"></i>
+                    <i class="bi bi-google text-primary"></i>
+                </div> -->
+            </div>
+        </div>
+
+        <!-- ISI FOOTER BIRU -->
+        <div class="container mt-5">
+            <div class="row py-3">
+
+                <!-- MENU -->
+                <div class="col-md-8">
+                    <div class="row">
+                        <div class="col-md-3 fw-bold">
+                            <p>Beranda</p>
+                            <p>Tentang Kami</p>
+                            <p>Layanan Kami</p>
+                            <p>Artikel dan Blog</p>
+                            <p>Galeri</p>
+                            <p>Kontak Kami</p>
+                        </div>
+
+                        <div class="col-md-9">
+                            <div class="row">
+                                <div class="col-lg-6 mb-3">Pembuatan Kolam Renang Pribadi</div>
+                                <div class="col-lg-6 mb-3">Kolam Komersial (Hotel, Vila, Waterpark)</div>
+                                <div class="col-lg-6 mb-3">Pembuatan Jacuzzi &amp; Water Feature</div>
+                                <div class="col-lg-6 mb-3">Renovasi &amp; Perawatan Kolam Renang</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- KONTAK -->
+                <div class="col-md-4">
+                    <h2 class="fw-bold text-dark text-center">0815-1428-9312</h2>
+                    <hr>
+                    <div class="d-flex gap-3">
+                        <i class="bi bi-phone fs-1"></i>
+                        <div>
+                            <h6 class="fw-bold">CUSTOMER SERVICE 24 JAM</h6>
+                            <p class="small">Konsultasikan seluruh keinginan Anda dalam pembangunan kolam renang
+                                pribadi, komersial, maupun jacuzzi kepada ahli konstruksi kami.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COPYRIGHT -->
+            <hr>
+            <p class="small mb-0">Copyright © YAN-QIE JAYA POOL (yan-qiejayapool.com). All rights reserved.</p>
+        </div>
+
+        <!-- WHATSAPP (di mobile hanya ikon) -->
+        <a href="https://wa.me/6281514289312"
+            class="btn btn-light rounded-pill position-fixed bottom-0 start-0 m-3 wa-pulse" aria-label="WhatsApp">
+            <i class="bi bi-whatsapp text-success fs-5"></i>
+            <span class="d-none d-sm-inline">Whatsapp Kami Sekarang</span>
+        </a>
+
+    </footer>
+
+
+    <button id="toTop" class="btn btn-primary rounded-circle position-fixed bottom-0 end-0 m-3"
+        aria-label="Kembali ke atas">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/glightbox.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
